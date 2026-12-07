@@ -45,6 +45,7 @@ const SITE = {
     { label: "CV", url: "images/Vedant_Palit_C_V_web.pdf" },
     { label: "Scholar", url: "https://scholar.google.com/citations?hl=en&user=aUL2jngAAAAJ" },
     { label: "Blog", url: "blogs.html" },
+    { label: "X", url: "https://x.com/vedantpalit1008" },
     { label: "GitHub", url: "https://github.com/vedantpalit" }
   ]
 };
