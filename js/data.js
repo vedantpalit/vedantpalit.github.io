@@ -75,10 +75,10 @@ const PAPERS = [
   {
     selected: true,
     title: "When Forgetting is not Catastrophic: On the Mechanics of Spurious Forgetting",
-    year: 2026,
     image: "images/fig1_x.png",
     imageDark: "images/fig1_x-dark.png",
     authors: "<strong>Vedant Palit</strong>, Florent Draye, Nicolas Zucchet, Zhijing Jin, Bernhard Schölkopf",
+    badges: [{ label: "ICLR 2027", tone: "iclr" }],
     links: [
       { label: "Repo", url: "https://github.com/vedantpalit/spurious-forgetting-mechanics" },
       { label: "Paper", url: "https://arxiv.org/abs/2610.08718" }
@@ -103,6 +103,7 @@ const PAPERS = [
     imageDark: "images/eutopia-dark.png",
     authors: "<strong>Vedant Palit</strong>, Udvas Das, Brahim Driss, Debabrota Basu",
     badges: [
+      { label: "ICLR 2027", tone: "iclr" },
       { label: "EWAF 2026 · Spotlight", tone: "ewaf" },
       { label: "ICML AI4LAW Workshop 2026", tone: "neurips" }
     ],

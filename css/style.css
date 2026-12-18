@@ -1145,6 +1145,7 @@ section h2.section-head {
 }
 
 .pill-acl     { color: #8a4f5e; background-color: #f8eff2; }
+.pill-iclr    { color: #00634c; background-color: #d4f8e9; }
 .pill-neurips { color: #6941c6; background-color: #f4f3ff; }
 .pill-ieee    { color: #175cd3; background-color: #eff8ff; }
 .pill-acm     { color: #7a5c2e; background-color: #f7f1e7; }
@@ -1153,6 +1154,7 @@ section h2.section-head {
 .pill-ewaf    { color: #1d6fa5; background-color: #ebf4fa; }
 
 :root[data-theme="dark"] .pill-acl     { color: #e3a5b4; background-color: rgba(227, 165, 180, 0.12); }
+:root[data-theme="dark"] .pill-iclr    { color: #58edbc; background-color: rgba(88, 237, 188, 0.14); }
 :root[data-theme="dark"] .pill-neurips { color: #c5a3ff; background-color: rgba(197, 163, 255, 0.12); }
 :root[data-theme="dark"] .pill-ieee    { color: #8ab4f8; background-color: rgba(138, 180, 248, 0.12); }
 :root[data-theme="dark"] .pill-acm     { color: #d9b98a; background-color: rgba(217, 185, 138, 0.12); }
