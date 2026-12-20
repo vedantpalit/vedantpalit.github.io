@@ -54,6 +54,8 @@ const SITE = {
 /* type colors the timeline dot: paper (red), position (blue),
    award (amber), milestone (gray) */
 const UPDATES = [
+  { date: "Dec '26", type: "paper", text: "Our paper <strong>“When Forgetting is not Catastrophic: On the Mechanics of Spurious Forgetting”</strong> has been accepted to <strong>ICLR 2027</strong>." },
+  { date: "Dec '26", type: "paper", text: "Our paper <strong>“Simulating Eutopia: Revisiting Long-term Fairness with Outcomes, Performativity, and Dynamics”</strong> has been accepted to <strong>ICLR 2027</strong>." },
   { date: "Aug '26", type: "paper", text: "Our paper <strong>“How Do Linear Probes Emerge? A Circuit-Tracing Framework with Concept-Targeted Attribution”</strong> has been accepted to <strong>EMNLP 2026</strong>." },
   { date: "Aug '26", type: "paper", text: "Our paper <strong>“CLT-Forge: A Scalable Library for Cross-Layer Transcoders and Attribution Graphs”</strong> has been accepted to the <strong>EMNLP 2026 Demo Track</strong>." },
   { date: "Jul '26", type: "position", text: "Started as a <strong>Pre-PhD Researcher</strong> at the <strong>Max Planck Institute for Intelligent Systems, Tübingen</strong>." },
