@@ -1151,7 +1151,7 @@ section h2.section-head {
 .pill-acm     { color: #7a5c2e; background-color: #f7f1e7; }
 .pill-cvf     { color: #4f7a28; background-color: #f3f8ec; }
 .pill-review  { color: #475467; background-color: #f2f4f7; }
-.pill-ewaf    { color: #1d6fa5; background-color: #ebf4fa; }
+.pill-ecaf    { color: #1d6fa5; background-color: #ebf4fa; }
 
 :root[data-theme="dark"] .pill-acl     { color: #e3a5b4; background-color: rgba(227, 165, 180, 0.12); }
 :root[data-theme="dark"] .pill-iclr    { color: #58edbc; background-color: rgba(88, 237, 188, 0.14); }
@@ -1160,7 +1160,20 @@ section h2.section-head {
 :root[data-theme="dark"] .pill-acm     { color: #d9b98a; background-color: rgba(217, 185, 138, 0.12); }
 :root[data-theme="dark"] .pill-cvf     { color: #a5d6a7; background-color: rgba(165, 214, 167, 0.12); }
 :root[data-theme="dark"] .pill-review  { color: #8a95a3; background-color: rgba(138, 149, 163, 0.13); }
-:root[data-theme="dark"] .pill-ewaf    { color: #7cc0eb; background-color: rgba(124, 192, 235, 0.12); }
+:root[data-theme="dark"] .pill-ecaf    { color: #7cc0eb; background-color: rgba(124, 192, 235, 0.12); }
+
+.spotlight {
+  margin-left: 4px;
+  padding-left: 8px;
+  border-left: 1px solid #a9c8dc;
+  color: #aa392c;
+  font-weight: 700;
+}
+
+:root[data-theme="dark"] .spotlight {
+  border-color: #476074;
+  color: #ff9585;
+}
 
 .entry .description {
   font-size: 14px;

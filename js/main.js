@@ -111,6 +111,14 @@
     lightbox.showModal();
   }
 
+  function venueBadge(badge) {
+    const pill = el("span", "pill pill-" + badge.tone, badge.label);
+    if (badge.spotlight) {
+      pill.append(" ", el("strong", "spotlight", "Spotlight"));
+    }
+    return pill;
+  }
+
   function entryNode(item) {
     const row = el("div", "entry");
     if (item.image) {
@@ -135,7 +143,7 @@
     meta.appendChild(el("div", "authors", item.authors));
     if (item.badges) {
       const badges = el("div", "badges");
-      item.badges.forEach(b => badges.appendChild(el("span", "pill pill-" + b.tone, b.label)));
+      item.badges.forEach(b => badges.appendChild(venueBadge(b)));
       meta.appendChild(badges);
     } else if (item.venue) {
       meta.appendChild(el("div", "venue", item.venue));
@@ -1481,7 +1489,7 @@
     row.appendChild(title);
     row.appendChild(el("div", "authors", item.authors));
     const line = el("div", "pub-line");
-    (item.badges || []).forEach(b => line.appendChild(el("span", "pill pill-" + b.tone, b.label)));
+    (item.badges || []).forEach(b => line.appendChild(venueBadge(b)));
     const links = el("span", "links");
     item.links.forEach(l => {
       const a = el("a", null, l.label);
