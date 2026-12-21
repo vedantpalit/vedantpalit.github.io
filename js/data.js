@@ -89,18 +89,6 @@ const PAPERS = [
   },
   {
     selected: true,
-    title: "How Do Linear Probes Emerge? A Circuit-Tracing Framework with Concept-Targeted Attribution",
-    image: "images/anchor.png",
-    imageDark: "images/anchor-dark.png",
-    authors: "<strong>Vedant Palit</strong>, Florent Draye, Terry Jingchen Zhang, Bernhard Schölkopf, Zhijing Jin",
-    badges: [{ label: "EMNLP 2026", tone: "acl" }],
-    links: [
-      { label: "Repo", url: "https://github.com/vedantpalit/concept-targeted-attribution" },
-      { label: "Paper", url: "https://arxiv.org/abs/2608.27510" }
-    ]
-  },
-  {
-    selected: true,
     title: "Simulating Eutopia: Revisiting Long-term Fairness with Outcomes, Performativity, and Dynamics",
     image: "images/eutopia.png",
     imageDark: "images/eutopia-dark.png",
@@ -113,6 +101,18 @@ const PAPERS = [
     links: [
       { label: "Repo", url: "https://github.com/brahimdriss/LoanSimulator" },
       { label: "Paper", url: "https://arxiv.org/abs/2607.19389" }
+    ]
+  },
+  {
+    selected: true,
+    title: "How Do Linear Probes Emerge? A Circuit-Tracing Framework with Concept-Targeted Attribution",
+    image: "images/anchor.png",
+    imageDark: "images/anchor-dark.png",
+    authors: "<strong>Vedant Palit</strong>, Florent Draye, Terry Jingchen Zhang, Bernhard Schölkopf, Zhijing Jin",
+    badges: [{ label: "EMNLP 2026", tone: "acl" }],
+    links: [
+      { label: "Repo", url: "https://github.com/vedantpalit/concept-targeted-attribution" },
+      { label: "Paper", url: "https://arxiv.org/abs/2608.27510" }
     ]
   },
   {
